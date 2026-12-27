@@ -6,6 +6,10 @@ A small, working sales CRM demonstrating [TensorPass AI Connect](https://github.
 
 [Watch the 20-second approval-flow recording (MP4)](docs/approval-demo.mp4). The recording shows real SDK/MCP behavior with a deterministic test model, not a live model-provider session.
 
+## Live demo
+
+[Open the hosted Relay CRM demo](https://relay-crm-demo.nativebench64.chatgpt.site). The public deployment uses the same React UI, domain logic and MCP tools, with a Cloudflare Worker adapter and short-lived isolated D1 demo sessions. Live HTTP and MCP verification passed (tool discovery, pipeline read, deal update, activity entry, and session isolation). A live AI provider connection still depends on the visitor's supported AI Wallet or site-key flow; it has not yet been verified with a live model account. Do not enter real customer data.
+
 ## What to try
 
 1. Connect your AI provider in the assistant via AI Connect (for example, the AI Wallet browser extension).

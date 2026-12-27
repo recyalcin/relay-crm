@@ -4,6 +4,8 @@ A small, working sales CRM demonstrating [TensorPass AI Connect](https://github.
 
 ![Relay CRM dashboard](docs/workspace.png)
 
+[Watch the 20-second approval-flow recording (MP4)](docs/approval-demo.mp4). The recording shows real SDK/MCP behavior with a deterministic test model, not a live model-provider session.
+
 ## What to try
 
 1. Connect your AI provider in the assistant via AI Connect (for example, the AI Wallet browser extension).
